@@ -1,0 +1,55 @@
+1.Show synchronous vs asynchronous execution.
+
+Ans:  synchronous
+
+console.log("Start");
+console.log("Process");
+console.log("End");
+
+Output: Start
+        Process
+        End
+
+      
+     asynchronous
+
+console.log("Start");
+
+setTimeout(() => {
+  console.log("Process");
+}, 2000);
+
+console.log("End");
+
+Output: Start
+        End
+        Process
+
+2.Print a message after 2 seconds.
+
+Ans: setTimeout(() => {
+  console.log("Hello after 2 seconds");
+}, 2000);
+
+Output: Hello after 2 seconds
+
+3.Print a counter every 1 second.
+
+Ans:  let count = 1;
+
+const interval = setInterval(() => {
+  console.log(count);
+  count++;
+}, 1000);
+
+Output: 1 
+        2
+        3
+        4
+        5
+        6
+        7
+        8
+        9
+       10
+
